@@ -1,0 +1,117 @@
+---
+title: Core Features and Use Cases
+description: Discover the main capabilities of the platform for effective documentation management and organization.
+---
+
+## Overview
+
+Artem Dihtiar provides a comprehensive documentation platform where you manage projects, organize content hierarchically, search efficiently, and share outputs seamlessly. Use these core features to streamline your workflow, from initial setup to public sharing.
+
+<Columns cols={2}>
+  <Card title="Organize Content" icon="folder" href="#organization">
+    Build intuitive hierarchies with folders and tags.
+  </Card>
+  <Card title="Manage Projects" icon="settings" href="#projects">
+    Track versions, collaborators, and workflows.
+  </Card>
+  <Card title="Search & Navigate" icon="search" href="#search">
+    Find documents quickly with advanced tools.
+  </Card>
+  <Card title="Export & Share" icon="share-2" href="#export">
+    Generate formats and links for distribution.
+  </Card>
+</Columns>
+
+## Document Organization and Hierarchy
+
+Create structured documentation spaces using folders, subfolders, and tags. You assign hierarchical paths like `projects/api/v1/endpoints` to mirror your project's architecture. Tags enable cross-referencing, such as `#api` or `#frontend`.
+
+<Steps>
+  <Step title="Create Folder" icon="folder-plus">
+    Navigate to your workspace root. Click the `+ Folder` button and name it `docs`.
+  </Step>
+  <Step title="Add Subfolders" icon="folder">
+    Inside `docs`, create `api` and `user-guide`. Drag files between them.
+  </Step>
+  <Step title="Apply Tags" icon="tag">
+    Select documents, add tags like `v1.0` or `draft`.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use tags for dynamic grouping. Query `tag:#api` to list all API-related files instantly.
+</Callout>
+
+## Project Management Tools
+
+Manage multiple projects with version control, task assignments, and change logs. You track edits, assign reviewers, and merge updates without conflicts.
+
+| Feature | Description | Benefit |
+|---------|-------------|---------|
+| Version History | Rollback to any commit | Prevents data loss |
+| Collaborators | Role-based access | Secure team workflows |
+| Tasks | Inline checklists | Track progress directly |
+
+<Expandable title="Advanced Workflow Example" default-open="false">
+
+Set up a project pipeline:
+
+````yaml
+projects:
+  - name: "API Docs"
+    versions: ["v1.0", "v2.0-beta"]
+    collaborators: ["user1@example.com", "user2@example.com"]
+    status: "review"
+````
+
+</Expandable>
+
+## Search and Navigation Functionalities
+
+Access content via full-text search, tag filters, or breadcrumb navigation. You refine results with operators like `from:folder "API endpoint"`.
+
+<Tabs>
+  <Tab title="Full-Text Search" icon="search">
+    Type keywords to match titles, content, and metadata. Supports fuzzy matching for typos.
+  </Tab>
+  <Tab title="Tag Search" icon="tag">
+    Filter by multiple tags: `#api AND #draft`. View results as a grid or list.
+  </Tab>
+  <Tab title="Advanced Filters" icon="filter">
+    Narrow by date, author, or status. Example: `modified:>2024-01-01 author:artem`.
+  </Tab>
+</Tabs>
+
+## Export and Sharing Options
+
+Export documents to PDF, Markdown, or HTML. Generate public share links with optional passwords. Embed previews in external sites.
+
+<CodeGroup tabs="Markdown,HTML,PDF">
+  ````markdown
+  # API Documentation
+  ## Endpoints
+  - GET `/users`
+  - POST `/users`
+  ````
+
+  ````html
+  <!DOCTYPE html>
+  <html>
+  <head><title>API Docs</title></head>
+  <body>
+    <h1>API Documentation</h1>
+  </body>
+  </html>
+  ````
+
+  ```bash
+  # CLI Export
+  artem export project/docs --format=pdf --output=api-docs.pdf
+  ```
+</CodeGroup>
+
+<Callout kind="success">
+  Share links auto-update with document changes. Set expiration dates for sensitive content.
+</Callout>
+
+These features empower you to build scalable documentation hubs. Start by organizing a sample project to experience the full workflow.

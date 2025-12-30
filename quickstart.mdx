@@ -1,0 +1,152 @@
+---
+title: Getting Started with Your Documentation Space
+description: Learn how to set up your account and create your first documentation project in just a few minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- Stable internet connection
+
+<Callout kind="info">
+
+Artem Dihtiar supports free accounts with unlimited public documentation spaces. Upgrade for private projects and advanced features.
+
+</Callout>
+
+## Sign Up and Log In
+
+Follow these steps to create your account and access the dashboard.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Navigate to `https://dashboard.example.com` in your browser.
+  </Step>
+  <Step title="Create Account" icon="user-plus">
+    Click **Sign Up** and enter your email, name, and password.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for a verification link and click it to activate your account.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard and sign in with your credentials.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="Email Login" icon="mail">
+    Use your registered email and password.
+  </Tab>
+  <Tab title="Social Login" icon="share-2">
+    Connect with Google or GitHub for faster access.
+  </Tab>
+</Tabs>
+
+## Create a New Documentation Space
+
+Once logged in, set up your first space.
+
+<Steps>
+  <Step title="New Space" icon="plus">
+    Click **New Space** in the top-right corner.
+  </Step>
+  <Step title="Name It" icon="edit-3">
+    Enter a name like "My Project Docs" and select a brand color, such as `#3B82F6`.
+  </Step>
+  <Step title="Customize" icon="settings">
+    Add a description: "Welcome to Artem Dihtiar's documentation."
+  </Step>
+  <Step title="Publish" icon="globe">
+    Save and publish. Your space is now live at a unique URL.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+
+Spaces are isolated projects. Create multiple for different teams or products.
+
+</Callout>
+
+## Add Your First Page
+
+Populate your space with content using MDX.
+
+<Steps>
+  <Step title="New Page" icon="file-plus">
+    In your space, select **New Page** and name it "Introduction".
+  </Step>
+  <Step title="Edit Content" icon="edit">
+    Use the built-in editor to add frontmatter and body content.
+  </Step>
+  <Step title="Preview and Save" icon="eye">
+    Preview changes, then **Publish** to make it live.
+  </Step>
+</Steps>
+
+Here's a complete example for your first page:
+
+<CodeGroup tabs="MDX,YAML">
+  ```mdx
+  ---
+  title: Welcome
+  description: Your first page.
+  ---
+
+  ## Hello World
+
+  This is your documentation space.
+  ```
+  ```yaml
+  title: Welcome
+  description: Your first page.
+  ```
+</CodeGroup>
+
+## Basic Interface Tour
+
+Explore the key areas of Artem Dihtiar.
+
+<Columns cols={3}>
+  <Card title="Sidebar Navigation" icon="menu" href="#navigation">
+    Access pages, settings, and analytics from the left sidebar.
+  </Card>
+  <Card title="Editor Workspace" icon="edit-3" href="#editor">
+    Real-time MDX editing with live preview and component library.
+  </Card>
+  <Card title="Publish Panel" icon="globe" href="#publish">
+    One-click publishing with custom domains and SEO controls.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced Customization" default-open="false">
+
+Configure themes, integrations, and webhooks in **Space Settings > Advanced**.
+
+For example, set a custom domain:
+
+```
+CNAME: docs.yourdomain.com
+Target: artemdihtiar.pages.dev
+```
+
+</Expandable>
+
+## Next Steps
+
+<Callout kind="success">
+
+Congratulations! You've created your first documentation space. Dive deeper with [authentication](/authentication) or explore [concepts](/concepts).
+
+</Callout>
+
+<Columns cols={2}>
+  <Card title="Customize Themes" icon="palette" href="/configuration">
+    Learn advanced styling and branding.
+  </Card>
+  <Card title="API Integration" icon="zap" href="/api">
+    Automate content with our REST API.
+  </Card>
+</Columns>
